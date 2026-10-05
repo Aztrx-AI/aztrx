@@ -2,6 +2,10 @@
 <html>
 <head><meta charset="utf-8"><title>Invoices</title></head>
 <body>
+<script>
+  // Simulates an already-logged-in session — alice, account #1.
+  document.cookie = "session=alice; path=/";
+</script>
 <h1>Your invoices</h1>
 <p>Logged in as Alice (account #1).</p>
 <p><a href="invoice.html?id=1">View invoice #1</a></p>
