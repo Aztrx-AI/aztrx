@@ -1,6 +1,6 @@
 # External failure survey — sprint day 1 (2026-10-21)
 
-Engine unchanged (HEAD `2be80e0`). Five projects we did not write, each run as
+Engine unchanged (HEAD `1e6b2c6`). Five projects we did not write, each run as
 `aztrx run <url> --repo <repo> --diff HEAD~1 --telemetry --no-boot` on a real
 upstream commit. No engine patch between runs.
 

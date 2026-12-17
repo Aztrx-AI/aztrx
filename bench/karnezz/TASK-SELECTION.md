@@ -1,6 +1,6 @@
 # Pilot task selection (pre-registered before any model run)
 
-Selected 2026-10-25, after implementation commit `1638443` and before any run
+Selected 2026-10-25, after implementation commit `737bdae` and before any run
 of either arm. The rule is `PROTOCOL.md` § Task selection rule.
 
 | | |
@@ -33,5 +33,5 @@ listed, and the most recent one passing the filter was taken:
 - The selector (this assistant) read the PR **title** while choosing. It did not
   read the body or diff, and the sealed files were written by redirection.
 - The selector will know which PR was chosen while running the arms. Both arms'
-  code, prompts and budgets were frozen in `1638443` and must not change.
+  code, prompts and budgets were frozen in `737bdae` and must not change.
 - One task is an anecdote. See `PROTOCOL.md` § Claims we will not make.

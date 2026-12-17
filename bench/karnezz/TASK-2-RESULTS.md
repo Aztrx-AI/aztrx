@@ -1,6 +1,6 @@
 # Task 2 results — `pawelmalak/flame`, buggy revision `188c5bc04b6a7bade12cded24259003dcc247999`
 
-Protocol: `TASK-2.md` (frozen in `a567849`, addenda A and B recorded before the
+Protocol: `TASK-2.md` (frozen in `5d7cb52`, addenda A and B recorded before the
 attempt they describe). Local only: Ollama, `qwen3.5:9b`, $0, Docker for the app.
 Traces: `results/task2/`. This is **one task and one attempt that reached
 experiments** — an anecdote, not a rate, and no comparison between the arms is claimed.
@@ -9,9 +9,9 @@ experiments** — an anecdote, not a rate, and no comparison between the arms is
 
 | # | Engine | Arm A (Karnezz) | Arm B (baseline) | Why void |
 |---|---|---|---|---|
-| 1 | `64d7b3a` | no experiments: reply cut by Ollama's default 4,096-token window | not run | `num_ctx` never set |
-| 2 | `57fa0c6` | no experiments: 12/12 hypotheses rejected, relations named readings bare | 4 turns, 1 valid call; sent `target` as a string 3× | schema could not require `snapshot.reading`; error had no example |
-| 3 | `37ffa38` | **ran** | **ran** | — |
+| 1 | `3ac2f78` | no experiments: reply cut by Ollama's default 4,096-token window | not run | `num_ctx` never set |
+| 2 | `871bb4f` | no experiments: 12/12 hypotheses rejected, relations named readings bare | 4 turns, 1 valid call; sent `target` as a string 3× | schema could not require `snapshot.reading`; error had no example |
+| 3 | `ef76640` | **ran** | **ran** | — |
 
 Each earlier attempt failed on an interface defect, was disclosed, fixed
 (generically, against the dev fixture and unit tests) and re-run from fresh containers.

@@ -6,7 +6,7 @@ answer was opened and it is calibration only.
 
 ## Frozen engine and model
 
-- Implementation under test: commit `64d7b3a` (accepted as the baseline by the
+- Implementation under test: commit `3ac2f78` (accepted as the baseline by the
   operator). Nothing under `src/core/hypothesis/`, `src/core/llm.ts` or the
   prompts changes between this commit and the end of the evaluation. A change
   after seeing a result voids the run; a later run would be labelled a second
@@ -74,7 +74,7 @@ Not provided: PR, issue, commit messages, history, the fixed revision, diffs, an
 
 ## Addendum A — attempt 1 void, attempt 2 (recorded before attempt 2 ran)
 
-Attempt 1, Arm A (pipeline, commit `a567849` on engine `64d7b3a`), produced **no
+Attempt 1, Arm A (pipeline, commit `5d7cb52` on engine `3ac2f78`), produced **no
 experiments**: generation ended `format_error` / `finishReason: length` after 1,126
 output tokens with a 2,970-token prompt. The Ollama server log shows
 `n_ctx_slot = 4096 … task.n_tokens = 2970 … n_tokens = 4095, truncated = 1`: the
@@ -90,7 +90,7 @@ runs both arms from fresh containers under the unchanged budgets.
 
 ## Addendum B — attempt 2 void, attempt 3 (recorded before attempt 3 ran)
 
-Attempt 2 (engine `57fa0c6`, `num_ctx` fixed) again reached no experiments, for two
+Attempt 2 (engine `871bb4f`, `num_ctx` fixed) again reached no experiments, for two
 further interface reasons, both seen in the run traces and neither about the task:
 
 - Arm A: generation completed (`stop`, 1,836 tokens) and returned 12 hypotheses, **all

@@ -1,6 +1,6 @@
 # Existing-suite baseline (before any Karnezz change)
 
-Measured at HEAD `50d33d1`, 2026-10-25, before `src/` was touched.
+Measured at HEAD `329d625`, 2026-10-25, before `src/` was touched.
 
 | Check | Before | After the Karnezz change |
 |---|---|---|
